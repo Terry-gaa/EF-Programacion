@@ -1,3 +1,4 @@
+# Aqui estan los arreglos paralelos y las funciones principales
 # (registrar, buscar, ordenar y mostrar)
 
 import validaciones
